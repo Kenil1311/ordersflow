@@ -1,0 +1,283 @@
+🧱 Tech Stack (Strict)
+
+Frontend: React.js (Vite preferred), Material UI or Ant Design
+
+Backend: Firebase (Authentication, Firestore, Cloud Functions)
+
+Storage: Firebase Storage (for PDFs & invoices)
+
+PDF Generation: jsPDF / pdf-lib
+
+State Management: Context API or Redux Toolkit
+
+Hosting: Firebase Hosting
+
+🔐 Authentication & Roles
+
+Firebase Email/Password authentication
+
+Roles:
+
+Admin
+
+Staff
+
+Role-based access control
+
+🏪 Marketplace Management
+
+Create CRUD module for marketplaces:
+
+Marketplace Name (Amazon, Meesho, Website, Offline)
+
+Marketplace Type (Online / Offline)
+
+Marketplace Code
+
+Active / Inactive status
+
+📦 Product Management
+
+Product module must include:
+
+Product Name
+
+Category (Medical / Surgical)
+
+Brand
+
+Description
+
+HSN Code
+
+GST %
+
+Variants:
+
+SKU
+
+Variant Name
+
+MRP
+
+Selling Price
+
+Expiry Date
+
+Batch Number
+
+Each product can have multiple SKUs per marketplace
+
+🧮 Inventory Management
+
+Central inventory
+
+Assign inventory to:
+
+Amazon
+
+Meesho
+
+Website
+
+Auto stock adjustment:
+
+When order is added
+
+When order is cancelled
+
+Low-stock alert
+
+🛒 Order Management
+
+Create Add Order flow:
+
+Select Marketplace
+
+Customer Details:
+
+Name
+
+Phone
+
+Address
+
+GST Number (optional)
+
+Product Details:
+
+Product
+
+Variant / SKU
+
+Quantity
+
+Price
+
+Tax Calculation:
+
+GST %
+
+CGST / SGST
+
+Discount
+
+Final Amount
+
+Order Date
+
+Order Status:
+
+Pending
+
+Packed
+
+Shipped
+
+Delivered
+
+Cancelled
+
+Cancel Reason (mandatory if cancelled)
+
+Tracking Number
+
+Inventory must auto-deduct based on marketplace selection.
+
+🧾 Invoice & Label PDF
+
+Generate two PDFs:
+
+1️⃣ Medical GST Invoice (India Format)
+
+Seller details
+
+Buyer details
+
+GST breakup (CGST / SGST)
+
+HSN codes
+
+Product expiry & batch
+
+Total amount in words
+
+2️⃣ Shipping Label PDF
+
+Order ID
+
+Customer address
+
+Phone number
+
+Marketplace logo
+
+PDFs must be:
+
+Downloadable
+
+Printable
+
+Stored in Firebase Storage
+
+📊 Reports Section
+
+Create report dashboard with:
+
+Sales Reports
+
+Date-wise
+
+Marketplace-wise
+
+Product-wise
+
+GST summary
+
+Inventory Reports
+
+Stock in hand
+
+Low stock
+
+Expiry-near products
+
+Order Reports
+
+Cancelled orders
+
+Delivered orders
+
+Pending orders
+
+Export options:
+
+PDF
+
+CSV
+
+🗂 Firebase Data Structure
+
+Design optimized Firestore collections:
+
+users
+
+marketplaces
+
+products
+
+variants
+
+inventory
+
+orders
+
+invoices
+
+Include indexes and best practices.
+
+🎯 Additional Requirements
+
+Clean UI
+
+Proper form validation
+
+Error handling
+
+Loading states
+
+Modular & scalable code
+
+🚀 Output Expectations
+
+Full project folder structure
+
+Firebase setup instructions
+
+Sample Firestore rules
+
+Example data
+
+Comments in code
+
+Build step-by-step and explain critical parts.
+
+💡 Tips for Best Results in Replit
+
+Generate module by module
+
+First ask for:
+
+Firebase schema
+
+Auth setup
+
+Then:
+
+Product & Inventory
+
+Orders
+
+PDF generation
+
+Reports
